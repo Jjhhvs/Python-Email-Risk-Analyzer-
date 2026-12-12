@@ -1,0 +1,129 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [4 0 R 6 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 5 0 R >>
+endobj
+5 0 obj
+<< /Length 3236 >>
+stream
+BT
+/F1 9 Tf
+42 795 Td
+13.5 TL
+(EMAIL RISK ANALYZER - SECURITY AUDIT REPORT) Tj T*
+(Generated: 2026-12-12 18:59:41 | File: phishing_email.eml) Tj T*
+(==============================================================================) Tj T*
+(RISK CLASSIFICATION: HIGH RISK   |   RISK SCORE: 100 / 100) Tj T*
+() Tj T*
+(EXECUTIVE SUMMARY:) Tj T*
+(Classified as HIGH RISK \(100/100\) based on 12 detected security indicator\(s\),) Tj T*
+(including: SPF Authentication FAIL, DKIM Authentication FAIL, DMARC Authentication) Tj T*
+(FAIL.) Tj T*
+() Tj T*
+(FINAL SECURITY RECOMMENDATION:) Tj T*
+(Do NOT click any links, reply to the sender, or open any attachments. Report this) Tj T*
+(message as phishing to your IT/Security team and delete it from your inbox. Sender) Tj T*
+(authentication \(SPF/DKIM/DMARC\) failed, strongly indicating spoofing. Treat) Tj T*
+(referenced or attached files as potentially malicious payloads.) Tj T*
+() Tj T*
+(1. SENDER & HEADER INFORMATION) Tj T*
+(   From:        "PayPal Security Center <service@paypal.com>" <alerts@paypa1-verify-account.xyz) Tj T*
+(   Reply-To:    support-desk@secure-claim-portal.ru) Tj T*
+(   Return-Path: <bounce@mailer-bot.top>) Tj T*
+(   To:          victim@example.com) Tj T*
+(   Subject:     URGENT ACTION REQUIRED: Your account is blocked - Verify immediately!) Tj T*
+(   Date:        Fri, 11 Dec 2026 09:42:10 +0000) Tj T*
+(   Hops:        2 Received header\(s\)) Tj T*
+() Tj T*
+(2. AUTHENTICATION RESULTS \(Missing headers shown as UNKNOWN\)) Tj T*
+(   SPF:   FAIL - Authentication-Results reported spf=fail \(mx.example.com: domain of mailer-bot) Tj T*
+(   DKIM:  FAIL - Authentication-Results reported dkim=fail \(signature verification failed\) head) Tj T*
+(   DMARC: FAIL - Authentication-Results reported dmarc=fail \(p=REJECT sp=REJECT dis=NONE\) heade) Tj T*
+() Tj T*
+(3. DETECTED THREATS & RISK BREAKDOWN) Tj T*
+(   1. [HIGH | +14 pts] SPF Authentication FAIL) Tj T*
+(      Authentication-Results reported spf=fail \(mx.example.com: domain of mailer-) Tj T*
+(      bot.top does not designate 185.220.101.45 as permitted sender\)) Tj T*
+(      smtp.mailfrom=bounce@mailer-bot.top) Tj T*
+(   2. [HIGH | +14 pts] DKIM Authentication FAIL) Tj T*
+(      Authentication-Results reported dkim=fail \(signature verification failed\)) Tj T*
+(      header.d=paypal.com) Tj T*
+(   3. [HIGH | +18 pts] DMARC Authentication FAIL) Tj T*
+(      Authentication-Results reported dmarc=fail \(p=REJECT sp=REJECT dis=NONE\)) Tj T*
+(      header.from=paypa1-verify-account.xyz) Tj T*
+(   4. [HIGH | +18 pts] Display Name Spoofing Detected) Tj T*
+(      Display name contains 'service@paypal.com' while actual sender address is) Tj T*
+(      'alerts@paypa1-verify-account.xyz'.) Tj T*
+(   5. [MEDIUM | +10 pts] Return-Path Domain Mismatch) Tj T*
+(      Return-Path domain 'mailer-bot.top' differs from From domain 'paypa1-verify-) Tj T*
+(      account.xyz'.) Tj T*
+(   6. [MEDIUM | +12 pts] Reply-To Domain Mismatch) Tj T*
+(      Replies are routed to 'secure-claim-portal.ru' instead of the sender domain) Tj T*
+(      'paypa1-verify-account.xyz'.) Tj T*
+(   7. [HIGH | +14 pts] Suspicious Sender Domain) Tj T*
+(      Sender domain 'paypa1-verify-account.xyz' flagged: Uses high-risk TLD) Tj T*
+ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 7 0 R >>
+endobj
+7 0 obj
+<< /Length 1908 >>
+stream
+BT
+/F1 9 Tf
+42 795 Td
+13.5 TL
+(      \(.xyz\); Possible typosquatted domain impersonating paypal.com) Tj T*
+(   8. [HIGH | +15 pts] Suspicious URL: hxxp://paypa1-verify-account[.]xyz/login?session=991) Tj T*
+(      Uses high-risk TLD \(.xyz\); Possible typosquatted domain impersonating) Tj T*
+(      paypal.com; Uses unencrypted HTTP for sensitive verification/login path;) Tj T*
+(      Misleading link: displays 'www.paypal.com' but actually points to) Tj T*
+(      'paypa1-verify-account.xyz') Tj T*
+(   9. [HIGH | +15 pts] Suspicious URL: hxxp://192[.]0.2.55/paypal/verify-login) Tj T*
+(      Uses raw IP address instead of a domain name; Uses unencrypted HTTP for) Tj T*
+(      sensitive verification/login path) Tj T*
+(   10. [HIGH | +5 pts] Suspicious URL: hxxp://bit[.]ly/3xFakeVerify) Tj T*
+(      Uses a URL shortener that masks the destination; Uses unencrypted HTTP for) Tj T*
+(      sensitive verification/login path) Tj T*
+(   11. [HIGH | +20 pts] Urgent / Threatening Language \(8 indicators\)) Tj T*
+(      Detected high-pressure phishing phrases: "Verify immediately", "Your account) Tj T*
+(      is blocked", "You won a prize", "Click here", "Urgent action required",) Tj T*
+(      "Confirm your password", "Account closure threat", "Unusual login alert".) Tj T*
+(   12. [HIGH | +18 pts] Risky Attachment \(Security_Update_Invoice.docm\)) Tj T*
+(      File 'Security_Update_Invoice.docm' \(MIME Attachment Header\) uses) Tj T*
+(      potentially dangerous extension '.docm'.) Tj T*
+() Tj T*
+(4. INSPECTED URLS \(DEFANGED\) & ATTACHMENTS) Tj T*
+(   - [SUSPICIOUS] hxxp://paypa1-verify-account[.]xyz/login?session=991) Tj T*
+(   - [SUSPICIOUS] hxxp://192[.]0.2.55/paypal/verify-login) Tj T*
+(   - [SUSPICIOUS] hxxp://bit[.]ly/3xFakeVerify) Tj T*
+(   - [CLEAN] hxxps://www[.]paypal.com/us/signin) Tj T*
+(   - Attachment [HIGH]: Security_Update_Invoice.docm \(MIME Attachment Header\)) Tj T*
+ET
+endstream
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000189 00000 n 
+0000000315 00000 n 
+0000003603 00000 n 
+0000003729 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R >>
+startxref
+5689
+%%EOF

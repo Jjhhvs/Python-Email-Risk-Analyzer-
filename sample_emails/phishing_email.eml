@@ -1,0 +1,75 @@
+Return-Path: <bounce@mailer-bot.top>
+Received: from unknown (HELO mail-relay.suspicious-host.ru) ([185.220.101.45])
+        by mx.example.com with ESMTP id x91k2026;
+        Fri, 11 Dec 2026 09:42:10 +0000
+Received: from localhost ([10.0.0.14])
+        by mail-relay.suspicious-host.ru with SMTP id 12ab34;
+        Fri, 11 Dec 2026 09:41:55 +0000
+Authentication-Results: mx.example.com;
+        spf=fail (mx.example.com: domain of mailer-bot.top does not designate 185.220.101.45 as permitted sender) smtp.mailfrom=bounce@mailer-bot.top;
+        dkim=fail (signature verification failed) header.d=paypal.com;
+        dmarc=fail (p=REJECT sp=REJECT dis=NONE) header.from=paypa1-verify-account.xyz
+From: "PayPal Security Center <service@paypal.com>" <alerts@paypa1-verify-account.xyz>
+Reply-To: support-desk@secure-claim-portal.ru
+To: victim@example.com
+Subject: URGENT ACTION REQUIRED: Your account is blocked - Verify immediately!
+Date: Fri, 11 Dec 2026 09:42:10 +0000
+Message-ID: <9948123.phish@mailer-bot.top>
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="BOUNDARY-PHISH-01"
+
+--BOUNDARY-PHISH-01
+Content-Type: multipart/alternative; boundary="BOUNDARY-ALT-01"
+
+--BOUNDARY-ALT-01
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Dear Customer,
+
+Urgent action required! Unusual login activity was detected on your account.
+Your account is blocked temporarily for your protection.
+
+Verify immediately within 24 hours or your balance will be permanently frozen.
+You won a prize in our annual customer audit ($250 loyalty bonus), which can
+only be claimed after restoring access.
+
+Click here to confirm your password and restore your account:
+http://192.0.2.55/paypal/verify-login
+Alternate mirror: http://bit.ly/3xFakeVerify
+
+Also review the attached Security_Update_Invoice.docm for offline verification.
+
+Regards,
+PayPal Security Department
+
+--BOUNDARY-ALT-01
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+<html>
+<body>
+  <p>Dear Customer,</p>
+  <p><strong>Urgent action required!</strong> Unusual login activity was detected on your account.</p>
+  <p><strong>Your account is blocked</strong> temporarily for your protection. <strong>Verify immediately</strong> within 24 hours.</p>
+  <p>Plus, <strong>You won a prize</strong> ($250 loyalty bonus) once you confirm your details.</p>
+  <p>
+    <a href="http://paypa1-verify-account.xyz/login?session=991">https://www.paypal.com/us/signin</a>
+  </p>
+  <p>
+    Or <a href="http://192.0.2.55/paypal/verify-login">Click here</a> to restore access,
+    or use <a href="http://bit.ly/3xFakeVerify">our quick link</a>.
+  </p>
+  <p>Please open the attached <code>Security_Update_Invoice.docm</code> if the portal is busy.</p>
+</body>
+</html>
+
+--BOUNDARY-ALT-01--
+
+--BOUNDARY-PHISH-01
+Content-Type: application/octet-stream; name="Security_Update_Invoice.docm"
+Content-Disposition: attachment; filename="Security_Update_Invoice.docm"
+Content-Transfer-Encoding: base64
+
+U2FmZSBzYW1wbGUgcGxhY2Vob2xkZXIgLSBub3QgYSByZWFsIG1hY3JvIGRvY3VtZW50Lg==
+--BOUNDARY-PHISH-01--

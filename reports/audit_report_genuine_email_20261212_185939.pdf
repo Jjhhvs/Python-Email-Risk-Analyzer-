@@ -1,0 +1,69 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [4 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 5 0 R >>
+endobj
+5 0 obj
+<< /Length 1728 >>
+stream
+BT
+/F1 9 Tf
+42 795 Td
+13.5 TL
+(EMAIL RISK ANALYZER - SECURITY AUDIT REPORT) Tj T*
+(Generated: 2026-12-12 18:59:39 | File: genuine_email.eml) Tj T*
+(==============================================================================) Tj T*
+(RISK CLASSIFICATION: LOW RISK   |   RISK SCORE: 0 / 100) Tj T*
+() Tj T*
+(EXECUTIVE SUMMARY:) Tj T*
+(No phishing, spoofing, or malicious content indicators were detected in this) Tj T*
+(email.) Tj T*
+() Tj T*
+(FINAL SECURITY RECOMMENDATION:) Tj T*
+(No significant phishing indicators were detected. Standard email hygiene still) Tj T*
+(applies: confirm unexpected requests or attachments before acting.) Tj T*
+() Tj T*
+(1. SENDER & HEADER INFORMATION) Tj T*
+(   From:        GitHub Notifications <noreply@github.com>) Tj T*
+(   Reply-To:    noreply@github.com) Tj T*
+(   Return-Path: <noreply@github.com>) Tj T*
+(   To:          developer@example.com) Tj T*
+(   Subject:     [GitHub] Weekly Dependabot security digest) Tj T*
+(   Date:        Fri, 11 Dec 2026 14:15:00 +0000) Tj T*
+(   Hops:        1 Received header\(s\)) Tj T*
+() Tj T*
+(2. AUTHENTICATION RESULTS \(Missing headers shown as UNKNOWN\)) Tj T*
+(   SPF:   PASS - Authentication-Results reported spf=pass \(mx.example.com: domain of noreply@gi) Tj T*
+(   DKIM:  PASS - Authentication-Results reported dkim=pass header.i=@github.com header.s=pf2023) Tj T*
+(   DMARC: PASS - Authentication-Results reported dmarc=pass \(p=REJECT sp=REJECT dis=NONE\) heade) Tj T*
+() Tj T*
+(3. DETECTED THREATS & RISK BREAKDOWN) Tj T*
+(   No threats or phishing indicators detected.) Tj T*
+() Tj T*
+(4. INSPECTED URLS \(DEFANGED\) & ATTACHMENTS) Tj T*
+(   - [CLEAN] hxxps://github[.]com/settings/security) Tj T*
+(   - No attachments detected.) Tj T*
+ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000183 00000 n 
+0000000309 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+2089
+%%EOF

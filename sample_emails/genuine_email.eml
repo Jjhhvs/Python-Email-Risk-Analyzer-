@@ -1,0 +1,56 @@
+Return-Path: <noreply@github.com>
+Received: from out-1.smtp.github.com (out-1.smtp.github.com [192.30.252.192])
+        by mx.example.com with ESMTPS id g77h2026
+        Fri, 11 Dec 2026 14:15:02 +0000
+Authentication-Results: mx.example.com;
+        spf=pass (mx.example.com: domain of noreply@github.com designates 192.30.252.192 as permitted sender) smtp.mailfrom=noreply@github.com;
+        dkim=pass header.i=@github.com header.s=pf2023;
+        dmarc=pass (p=REJECT sp=REJECT dis=NONE) header.from=github.com
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=github.com; s=pf2023;
+        h=from:reply-to:to:subject:date:message-id; bh=dummyhash=; b=dummysig=
+From: GitHub Notifications <noreply@github.com>
+Reply-To: noreply@github.com
+To: developer@example.com
+Subject: [GitHub] Weekly Dependabot security digest
+Date: Fri, 11 Dec 2026 14:15:00 +0000
+Message-ID: <digest-20261211@github.com>
+MIME-Version: 1.0
+Content-Type: multipart/alternative; boundary="BOUNDARY-GENUINE-01"
+
+--BOUNDARY-GENUINE-01
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Hello developer,
+
+Here is your weekly Dependabot summary for your repositories:
+- 0 critical alerts
+- 1 informational dependency update available
+
+You can review your repository settings at any time:
+https://github.com/settings/security
+
+Best regards,
+The GitHub Team
+
+--BOUNDARY-GENUINE-01
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+<html>
+<body>
+  <p>Hello developer,</p>
+  <p>Here is your weekly Dependabot summary for your repositories:</p>
+  <ul>
+    <li>0 critical alerts</li>
+    <li>1 informational dependency update available</li>
+  </ul>
+  <p>
+    You can review your repository settings at
+    <a href="https://github.com/settings/security">https://github.com/settings/security</a>.
+  </p>
+  <p>Best regards,<br>The GitHub Team</p>
+</body>
+</html>
+
+--BOUNDARY-GENUINE-01--

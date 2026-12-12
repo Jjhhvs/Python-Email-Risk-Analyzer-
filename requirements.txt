@@ -1,0 +1,6 @@
+# Email Risk Analyzer Dependencies
+# --------------------------------
+# ReportLab is used to generate formatted PDF Security Audit Reports.
+# All other modules (email.parser, re, http.server, json, urllib, etc.)
+# use Python's built-in Standard Library.
+reportlab>=4.0.0
